@@ -1,10 +1,13 @@
-import profile from "../assets/profile.jpg";
+import profile from "../assets/profile-tiktok.jpg";
 import Typing from "./Typing";
+import Terrain from "./Terrain";
 import { portfolioData } from "../data/portfoliodata";
 
 function Hero() {
   return (
     <section className="hero">
+      <Terrain />
+
       <div className="hero-left">
         <h1>
           <span className="hero-greeting">Hi, I&apos;m</span>

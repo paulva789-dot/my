@@ -21,13 +21,6 @@ const experience: ExperienceItem[] = [
       "Designed and developed a modern responsive website using HTML, CSS and JavaScript.",
   },
   {
-    year: "2024",
-    title: "Mobile Banking App",
-    subtitle: "Flutter Developer",
-    description:
-      "Built a secure banking application using Flutter and Firebase authentication.",
-  },
-  {
     year: "2025",
     title: "React & TypeScript Portfolio",
     subtitle: "Frontend Developer",

@@ -9,24 +9,6 @@ const projects = [
     demo: "https://trek-cameroon.vercel.app",
   },
   {
-    title: "CITF — Cameroon International Tourism Fair",
-    description:
-      "The official bilingual website for the Cameroon International Tourism Fair in Limbe, handling exhibitor and buyer applications, a destination guide, and the fair's press archive.",
-    image: "/images/citf.jpg",
-    technologies: ["Next.js", "React", "TypeScript"],
-    github: "#",
-    demo: "https://citfcm.vercel.app",
-  },
-  {
-    title: "Flora Travel & Tours",
-    description:
-      "A bilingual website rebuild for a tour operator in Limbe, Cameroon, with an Express API behind the enquiry form, mailing list and tour deposits.",
-    image: "/images/flora-travel.jpg",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Express"],
-    github: "#",
-    demo: "https://floratravelsite.vercel.app",
-  },
-  {
     title: "Reeyo Admin Dashboard",
     description:
       "An admin dashboard for the Reeyo platform, with live data dashboards, user and vendor management, wired to a real backend API.",
@@ -50,15 +32,6 @@ const projects = [
       "A modern responsive website developed for CSSH with clean UI and responsive layouts.",
     image: "/images/cssh.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    github: "#",
-    demo: "#",
-  },
-  {
-    title: "Mobile Banking App",
-    description:
-      "A secure Flutter banking application with authentication and a modern interface.",
-    image: "/images/mobile-banking.png",
-    technologies: ["Flutter", "Firebase"],
     github: "#",
     demo: "#",
   },

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 
+import { initReveal } from './utils/reveal';
 import Loader from './components/Loader';
 import ScrollToTop from './components/ScrollToTop';
 import ScrollControls from './components/ScrollControls';
@@ -11,6 +12,18 @@ import Projects from './pages/Projects';
 import Experience from './pages/Experience';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+
+/** Re-arms the scroll reveal whenever a new page's markup lands. */
+const Reveal: React.FC = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(initReveal);
+    return () => window.cancelAnimationFrame(frame);
+  }, [pathname]);
+
+  return null;
+};
 
 const App: React.FC = () => {
   const [showLoader, setShowLoader] = useState(true);
@@ -27,6 +40,7 @@ const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
+      <Reveal />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />

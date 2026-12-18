@@ -33,9 +33,9 @@ body.dark{
   --border:rgba(201,168,255,0.15);
   --border-strong:rgba(201,168,255,0.30);
 
-  --ink:#f3f0ff;
-  --ink-soft:#b3abd4;
-  --ink-faint:#8f87b0;
+  --ink:#f5f2ff;
+  --ink-soft:#c9c2e6;
+  --ink-faint:#a49dc2;
 
   /* 10 — accents */
   --accent:#a468f7;
@@ -68,9 +68,9 @@ body.light{
   --border:rgba(40,28,78,0.14);
   --border-strong:rgba(40,28,78,0.30);
 
-  --ink:#171430;
-  --ink-soft:#524c6c;
-  --ink-faint:#6b6488;
+  --ink:#141129;
+  --ink-soft:#453f5e;
+  --ink-faint:#5a5478;
 
   --accent:#5b2fd4;
   --accent-press:#4721ad;
@@ -89,7 +89,7 @@ body.light{
   --error:#b93d29;
   --error-wash:rgba(185,61,41,0.1);
 
-  --terrain-opacity:0.55;
+  --terrain-opacity:0.46;
   --plate:#efecf8;
 }
 
@@ -121,9 +121,13 @@ body.light{
   --lh-head:1.18;
   --lh-body:1.55;
 
-  --t-meta:0.75rem;      /* 12px — meta only */
-  --t-sec:0.875rem;      /* 14px */
-  --t-body:1rem;         /* 16px */
+  --t-meta:0.8125rem;    /* 13px — meta only */
+  --t-sec:1rem;          /* 16px — supporting */
+  --t-body:1.125rem;     /* 18px — body */
+  --t-lead:1.25rem;      /* 20px — ledes */
+  --t-card:1.25rem;      /* 20px — card title */
+  --t-card-lg:1.5rem;    /* 24px — plate title */
+  --t-panel:1.75rem;     /* 28px — panel heading */
 }
 
 /* ---------------- Base ---------------- */
@@ -232,7 +236,7 @@ section{
 
 .section-text,
 .page-banner > p{
-  font-size:1.0625rem;
+  font-size:var(--t-lead);
   max-width:62ch;
   color:var(--ink-soft);
   margin-bottom:var(--s4);
@@ -326,7 +330,7 @@ section{
   gap:8px;
   font-stretch:var(--w-wide);
   font-weight:var(--fw-semi);
-  font-size:1.0625rem;
+  font-size:var(--t-card);
   letter-spacing:-0.01em;
   white-space:nowrap;
 }
@@ -472,17 +476,6 @@ section{
 }
 
 /* generated contours — the one bold element */
-.hero::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:url("/images/terrain.svg") center / 100% 100% no-repeat;
-  opacity:var(--terrain-opacity);
-  -webkit-mask-image:linear-gradient(180deg, #000 0%, #000 42%, transparent 94%);
-  mask-image:linear-gradient(180deg, #000 0%, #000 42%, transparent 94%);
-  pointer-events:none;
-  z-index:0;
-}
 
 .hero-left,
 .hero-right{
@@ -501,7 +494,7 @@ section{
 /* the greeting is the quiet part; the name is the loud part */
 .hero h1 .hero-greeting{
   display:block;
-  font-size:clamp(1rem, 1.5vw, 1.25rem);
+  font-size:clamp(1.125rem, 1.6vw, 1.375rem);
   font-stretch:var(--w-narrow);
   font-weight:var(--fw-med);
   letter-spacing:0.01em;
@@ -515,7 +508,7 @@ section{
 }
 
 .hero h3{
-  font-size:clamp(1.0625rem, 1.9vw, 1.375rem);
+  font-size:clamp(1.1875rem, 2vw, 1.5rem);
   font-weight:var(--fw-med);
   font-stretch:var(--w-norm);
   color:var(--accent-2);
@@ -527,7 +520,7 @@ section{
 
 .hero-text{
   max-width:46ch;
-  font-size:1.0625rem;
+  font-size:var(--t-lead);
   color:var(--ink-soft);
   margin-bottom:var(--s5);
 }
@@ -738,7 +731,7 @@ section{
 }
 
 .home-card h3{
-  font-size:1.125rem;
+  font-size:var(--t-card);
   font-stretch:var(--w-mid);
   margin-bottom:var(--s1);
 }
@@ -844,7 +837,7 @@ section{
 
 .about-content h3{
   color:var(--accent-2);
-  font-size:1.1875rem;
+  font-size:var(--t-card-lg);
   font-weight:var(--fw-med);
   font-stretch:var(--w-norm);
   margin-bottom:var(--s3);
@@ -939,7 +932,7 @@ section{
 }
 
 .skill-title h3{
-  font-size:1rem;
+  font-size:var(--t-body);
   font-stretch:var(--w-mid);
   font-weight:var(--fw-semi);
 }
@@ -983,7 +976,7 @@ section{
 }
 
 .service-card h3{
-  font-size:1.125rem;
+  font-size:var(--t-card);
   font-stretch:var(--w-mid);
   margin-bottom:var(--s1);
 }
@@ -1018,7 +1011,7 @@ section{
 }
 
 .project-content h3{
-  font-size:1.375rem;
+  font-size:var(--t-card-lg);
   font-stretch:var(--w-mid);
   letter-spacing:-0.01em;
   margin-bottom:var(--s2);
@@ -1133,7 +1126,7 @@ section{
 }
 
 .timeline-content h3{
-  font-size:1.3125rem;
+  font-size:var(--t-card-lg);
   font-stretch:var(--w-mid);
   margin-bottom:4px;
 }
@@ -1196,7 +1189,7 @@ section{
 }
 
 .contact-hero-card h3{
-  font-size:1.0625rem;
+  font-size:var(--t-card);
   font-stretch:var(--w-mid);
   margin-bottom:var(--s2);
 }
@@ -1224,7 +1217,7 @@ section{
 
 .contact-panel-heading h2{
   font-stretch:var(--w-mid);
-  font-size:1.5rem;
+  font-size:var(--t-panel);
   margin-bottom:4px;
 }
 
@@ -1275,7 +1268,7 @@ section{
   border:1px solid var(--border);
   border-radius:var(--r);
   color:var(--ink-soft);
-  font-size:15px;
+  font-size:var(--t-sec);
   transition:border-color .15s linear, color .15s linear;
 }
 
@@ -1471,7 +1464,7 @@ footer a:hover{ color:var(--amber); }
     max-width:300px;
   }
 
-  .hero::before{
+  .terrain{
     -webkit-mask-image:linear-gradient(180deg, #000 0%, #000 55%, transparent 98%);
     mask-image:linear-gradient(180deg, #000 0%, #000 55%, transparent 98%);
   }

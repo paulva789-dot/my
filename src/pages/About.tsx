@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageTransition from "../components/PageTransition";
-import profile from "../assets/profile.jpg";
+import profile from "../assets/profile-tiktok.jpg";
 import { portfolioData } from "../data/portfoliodata";
 
 function About() {

@@ -1,17 +1,166 @@
-/*==========================================
-ANIMATIONS.CSS
-Motion is kept to: the hero entrance (style.css),
-button/link colour changes, and the loader.
-Everything else stays still.
-==========================================*/
+/* ============================================================
+   Motion
+   One orchestrated moment on load — the survey sheet drawing
+   itself — then motion only where it answers something the
+   reader did. Nothing here is required to read the page.
+   ============================================================ */
+
+/* ---------------- the contour sheet ---------------- */
+
+.terrain{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:var(--terrain-opacity);
+  -webkit-mask-image:linear-gradient(180deg, #000 0%, #000 42%, transparent 94%);
+  mask-image:linear-gradient(180deg, #000 0%, #000 42%, transparent 94%);
+}
+
+.terrain svg{
+  display:block;
+  width:100%;
+  height:100%;
+}
+
+/* every contour carries pathLength="1", so one dash value draws them all evenly */
+.terrain .contour{
+  stroke-dasharray:1;
+  stroke-dashoffset:1;
+  animation:draw-contour 2.6s cubic-bezier(.33,.1,.25,1) forwards;
+}
+
+/* index contours lead, the lighter ones follow */
+.terrain .c0{ animation-delay:0ms; }
+.terrain .c1{ animation-delay:140ms; }
+.terrain .c2{ animation-delay:280ms; }
+.terrain .c3{ animation-delay:420ms; }
+.terrain .c4{ animation-delay:560ms; }
+
+@keyframes draw-contour{
+  to{ stroke-dashoffset:0; }
+}
+
+/* ---------------- hero entrance ---------------- */
+
+.hero-left > *,
+.hero-right,
+.hero-margin{
+  animation:rise .7s cubic-bezier(.2,.7,.3,1) both;
+}
+
+.hero-left h1{ animation-delay:.10s; }
+.hero-left h3{ animation-delay:.20s; }
+.hero-text{ animation-delay:.28s; }
+.hero-buttons{ animation-delay:.36s; }
+.hero-right{ animation-delay:.22s; }
+.hero-margin{ animation-delay:.46s; }
+
+@keyframes rise{
+  from{ opacity:0; transform:translateY(14px); }
+  to{ opacity:1; transform:none; }
+}
+
+/* the registration ticks snap in after the frame has arrived */
+.hero-photo-frame::before,
+.hero-photo-frame::after{
+  animation:tick .4s ease-out .8s both;
+}
+
+@keyframes tick{
+  from{ opacity:0; transform:scale(.6); }
+  to{ opacity:1; transform:none; }
+}
+
+/* ---------------- scroll reveal ---------------- */
+/* .will-reveal is added by JS, so without it nothing is ever hidden */
+
+/* keyframes, not transitions: `both` fill guarantees the element ends
+   visible even if the animation is interrupted or never ticks */
+
+.will-reveal{
+  opacity:0;
+}
+
+.will-reveal.is-in{
+  animation:reveal .55s cubic-bezier(.2,.7,.3,1) var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal{
+  from{ opacity:0; transform:translateY(12px); }
+  to{ opacity:1; transform:none; }
+}
+
+/* a section heading's rule draws out to the edge of the sheet */
+h2.will-reveal::after{
+  transform:scaleX(0);
+  transform-origin:left center;
+}
+
+h2.will-reveal.is-in::after{
+  animation:draw-rule .8s cubic-bezier(.2,.7,.3,1) calc(var(--reveal-delay, 0ms) + 120ms) both;
+}
+
+@keyframes draw-rule{
+  from{ transform:scaleX(0); }
+  to{ transform:scaleX(1); }
+}
+
+/* ---------------- response to the reader ---------------- */
+
+.project-card img{
+  transition:transform .45s cubic-bezier(.2,.7,.3,1);
+}
+
+.project-card:hover img{
+  transform:scale(1.03);
+}
+
+.btn-primary,
+.btn-secondary,
+.project-buttons a{
+  transition:background .15s linear, border-color .15s linear, color .15s linear;
+}
+
+.btn-primary:active,
+.btn-secondary:active,
+.project-buttons a:active{
+  transform:translateY(1px);
+}
+
+/* the station marker on the experience rule answers a hover */
+.timeline-card:hover .timeline-content::before{
+  transform:rotate(45deg) scale(1.35);
+  transition:transform .25s cubic-bezier(.2,.7,.3,1);
+}
+
+.timeline-content::before{
+  transition:transform .25s cubic-bezier(.2,.7,.3,1);
+}
+
+/* keyboard focus is always visible, and never animated away */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible{
+  outline:2px solid var(--amber-fill);
+  outline-offset:2px;
+}
+
+/* ---------------- reduced motion ---------------- */
 
 @media (prefers-reduced-motion: reduce){
-  *,
-  *::before,
-  *::after{
+  *,*::before,*::after{
     animation-duration:.01ms !important;
     animation-iteration-count:1 !important;
     transition-duration:.01ms !important;
     scroll-behavior:auto !important;
   }
+
+  /* leave the finished state, never a half-drawn sheet */
+  .terrain .contour{ stroke-dashoffset:0; animation:none; }
+  .will-reveal,
+  .will-reveal.is-in{ opacity:1; transform:none; animation:none; }
+  h2.will-reveal::after,
+  h2.will-reveal.is-in::after{ transform:scaleX(1); animation:none; }
 }

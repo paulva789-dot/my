@@ -7,7 +7,8 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaGithub,
-  FaLinkedin,
+  FaInstagram,
+  FaTiktok,
   FaPaperPlane,
   FaBriefcase,
   FaLaptopCode,
@@ -133,10 +134,18 @@ function Contact() {
           </div>
 
           <div className="contact-card">
-            <FaLinkedin />
+            <FaInstagram />
             <div>
-              <h3>LinkedIn</h3>
-              <p>linkedin.com/in/your-profile</p>
+              <h3>Instagram</h3>
+              <p>instagram.com/mfeguesale</p>
+            </div>
+          </div>
+
+          <div className="contact-card">
+            <FaTiktok />
+            <div>
+              <h3>TikTok</h3>
+              <p>tiktok.com/@big.paulo19</p>
             </div>
           </div>
 
@@ -144,8 +153,11 @@ function Contact() {
             <a href="https://github.com/PaulEloundou" target="_blank" rel="noreferrer" aria-label="GitHub">
               <FaGithub />
             </a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-              <FaLinkedin />
+            <a href="https://www.instagram.com/mfeguesale" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <FaInstagram />
+            </a>
+            <a href="https://www.tiktok.com/@big.paulo19" target="_blank" rel="noreferrer" aria-label="TikTok">
+              <FaTiktok />
             </a>
             <a href="mailto:pauleloundou@icloud.com" aria-label="Email">
               <FaEnvelope />
