@@ -22,10 +22,9 @@ function Home() {
 
       <section id="about" className="home-section home-about">
         <div className="home-section-heading">
-          <p className="section-tag">About</p>
-          <h2>Building calm, modern, user-first experiences.</h2>
+          <h2>About</h2>
           <p>
-            I create polished interfaces and thoughtful digital products that feel
+            I build polished interfaces and thoughtful digital products that feel
             simple, clear, and memorable.
           </p>
         </div>
@@ -46,8 +45,8 @@ function Home() {
 
       <section id="skills" className="home-section">
         <div className="home-section-heading">
-          <p className="section-tag">Skills</p>
-          <h2>Core strengths and growing expertise.</h2>
+          <h2>Skills</h2>
+          <p>Core strengths and growing expertise.</p>
         </div>
 
         <div className="home-grid">
@@ -62,8 +61,8 @@ function Home() {
 
       <section id="projects" className="home-section">
         <div className="home-section-heading">
-          <p className="section-tag">Projects</p>
-          <h2>Selected work that blends creativity with function.</h2>
+          <h2>Projects</h2>
+          <p>Selected work that blends creativity with function.</p>
         </div>
 
         <div className="home-grid">
@@ -79,8 +78,8 @@ function Home() {
 
       <section id="experience" className="home-section">
         <div className="home-section-heading">
-          <p className="section-tag">Experience</p>
-          <h2>Growth through real projects and practical learning.</h2>
+          <h2>Experience</h2>
+          <p>Growth through real projects and practical learning.</p>
         </div>
 
         <div className="home-experience-list">
@@ -96,8 +95,8 @@ function Home() {
 
       <section id="services" className="home-section">
         <div className="home-section-heading">
-          <p className="section-tag">Services</p>
-          <h2>Support for elegant websites and digital products.</h2>
+          <h2>Services</h2>
+          <p>Support for elegant websites and digital products.</p>
         </div>
 
         <div className="home-grid">
@@ -112,7 +111,6 @@ function Home() {
 
       <section id="contact" className="home-section home-contact">
         <div className="home-card home-contact-card">
-          <p className="section-tag">Contact</p>
           <h2>Ready to bring your next idea to life?</h2>
           <p>
             Let’s discuss your project, your goals, and how I can help shape a

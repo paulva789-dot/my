@@ -57,7 +57,6 @@ function Contact() {
       <Navbar />
 
       <section className="page-banner">
-        <span className="contact-pill">Open for opportunities</span>
         <h1>Let’s create something memorable.</h1>
         <p>
           From polished landing pages to meaningful digital experiences, I’d love
@@ -96,9 +95,6 @@ function Contact() {
             <li>Creative landing pages and digital experiences</li>
           </ul>
           <p className="hero-note">Usually replies within 24 hours.</p>
-          <p className="hero-note hero-quick-response">
-            Hello, How can we be of Service to you. Thanks For Getting in Contact
-          </p>
         </div>
       </section>
 

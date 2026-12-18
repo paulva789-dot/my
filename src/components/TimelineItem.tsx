@@ -22,9 +22,9 @@ function TimelineItem({
 
       <div className="timeline-content">
 
-        <h2>{title}</h2>
+        <h3>{title}</h3>
 
-        <h4>{subtitle}</h4>
+        <p className="timeline-meta">{subtitle}</p>
 
         <p>{description}</p>
 

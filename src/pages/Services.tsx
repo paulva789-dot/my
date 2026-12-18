@@ -27,8 +27,8 @@ function Services() {
 
         <div className="services-grid">
           <div className="service-card">
-            <FaCode size={28} />
-            <h2>Web Development</h2>
+            <FaCode />
+            <h3>Web Development</h3>
             <p>
               I build responsive, modern websites with clean structure, strong
               user experience, and scalable front-end architecture.
@@ -36,8 +36,8 @@ function Services() {
           </div>
 
           <div className="service-card">
-            <FaMobileAlt size={28} />
-            <h2>Mobile Development</h2>
+            <FaMobileAlt />
+            <h3>Mobile Development</h3>
             <p>
               I develop Flutter-based mobile applications focused on usability,
               performance, and smooth interaction across devices.
@@ -45,8 +45,8 @@ function Services() {
           </div>
 
           <div className="service-card">
-            <FaPaintBrush size={28} />
-            <h2>UI / UX Design</h2>
+            <FaPaintBrush />
+            <h3>UI / UX Design</h3>
             <p>
               I create elegant interfaces with intuitive layouts, strong visual
               hierarchy, and a user-centered experience.
@@ -54,8 +54,8 @@ function Services() {
           </div>
 
           <div className="service-card">
-            <FaLaptopCode size={28} />
-            <h2>Software Engineering</h2>
+            <FaLaptopCode />
+            <h3>Software Engineering</h3>
             <p>
               I support software projects from planning to implementation with
               organized logic, maintainable code, and practical problem-solving.
@@ -63,29 +63,29 @@ function Services() {
           </div>
         </div>
 
-        <section className="page">
+        <section>
           <h2>Why Work With Me?</h2>
           <div className="services-grid">
             <div className="service-card">
-              <FaBolt size={28} />
+              <FaBolt />
               <h3>Fast Learner</h3>
               <p>I quickly adapt to new tools, frameworks, and challenges.</p>
             </div>
 
             <div className="service-card">
-              <FaLightbulb size={28} />
+              <FaLightbulb />
               <h3>Creative</h3>
               <p>I focus on simple, modern, and user-friendly solutions.</p>
             </div>
 
             <div className="service-card">
-              <FaUsers size={28} />
+              <FaUsers />
               <h3>Team Player</h3>
               <p>I collaborate well, communicate clearly, and support shared goals.</p>
             </div>
 
             <div className="service-card">
-              <FaCheckCircle size={28} />
+              <FaCheckCircle />
               <h3>Reliable</h3>
               <p>I deliver quality work with attention to detail and consistency.</p>
             </div>

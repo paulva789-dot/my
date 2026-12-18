@@ -2,21 +2,13 @@ import profile from "../assets/profile.jpg";
 import Typing from "./Typing";
 import { portfolioData } from "../data/portfoliodata";
 
-const nameParts = portfolioData.name.trim().split(/\s+/);
-const monogram = `${nameParts[0]?.[0] ?? ""}${nameParts[nameParts.length - 1]?.[0] ?? ""}`;
-
 function Hero() {
   return (
     <section className="hero">
-      <span className="hero-watermark" aria-hidden="true">
-        {monogram}
-      </span>
-
       <div className="hero-left">
-        <p className="welcome">{portfolioData.title}</p>
-
         <h1>
-          Hi, I&apos;m <span>{portfolioData.name}</span>
+          <span className="hero-greeting">Hi, I&apos;m</span>
+          <span>{portfolioData.name}</span>
         </h1>
 
         <h3>
@@ -44,6 +36,21 @@ function Hero() {
           </span>
         </div>
       </div>
+
+      <dl className="hero-margin">
+        <div>
+          <dt>Based in</dt>
+          <dd>Buea, Cameroon</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Web, mobile and software systems</dd>
+        </div>
+        <div>
+          <dt>Open to</dt>
+          <dd>Internships, freelance and team projects</dd>
+        </div>
+      </dl>
     </section>
   );
 }

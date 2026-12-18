@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { FaMoon, FaSun } from "react-icons/fa";
 import { useTheme } from "../context/useTheme";
 
@@ -43,22 +43,11 @@ function Navbar() {
 
   return (
     <div className="navbar-shell">
-      <button
-        type="button"
-        className={`top-left-hamburger ${isMenuOpen ? "open" : ""}`}
-        onClick={() => setIsMenuOpen((open) => !open)}
-        aria-label="Toggle navigation menu"
-        aria-expanded={isMenuOpen}
-      >
-        <span className="hamburger-line" />
-        <span className="hamburger-line" />
-        <span className="hamburger-line" />
-        <span className="hamburger-line" />
-      </button>
-
       <header className="navbar">
         <div className="logo">
-          <h1>My Portfolio</h1>
+          <Link to="/" className="logo-link" onClick={closeMenu}>
+            My Portfolio
+          </Link>
         </div>
 
         <nav className="desktop-nav" aria-label="Primary navigation">
@@ -74,8 +63,25 @@ function Navbar() {
         </nav>
 
         <div className="navbar-actions">
-          <button className="theme-btn" onClick={toggleTheme}>
+          <button
+            type="button"
+            className="theme-btn"
+            onClick={toggleTheme}
+            aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+          >
             {theme === "dark" ? <FaSun /> : <FaMoon />}
+          </button>
+          <button
+            type="button"
+            className={`top-left-hamburger ${isMenuOpen ? "open" : ""}`}
+            onClick={() => setIsMenuOpen((open) => !open)}
+            aria-label="Toggle navigation menu"
+            aria-expanded={isMenuOpen}
+          >
+            <span className="hamburger-line" />
+            <span className="hamburger-line" />
+            <span className="hamburger-line" />
+            <span className="hamburger-line" />
           </button>
         </div>
       </header>

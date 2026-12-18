@@ -65,22 +65,22 @@ function About() {
 
       <section className="stats">
         <div className="stat-card">
-          <h2>10+</h2>
+          <p className="stat-figure">10+</p>
           <p>Projects Completed</p>
         </div>
 
         <div className="stat-card">
-          <h2>8+</h2>
+          <p className="stat-figure">8+</p>
           <p>Technologies Used</p>
         </div>
 
         <div className="stat-card">
-          <h2>2+</h2>
+          <p className="stat-figure">2+</p>
           <p>Years Learning</p>
         </div>
 
         <div className="stat-card">
-          <h2>100%</h2>
+          <p className="stat-figure">100%</p>
           <p>Commitment</p>
         </div>
       </section>
