@@ -50,7 +50,6 @@
 /* ---------------- hero entrance ---------------- */
 
 .hero-left > *,
-.hero-right,
 .hero-margin{
   animation:rise .7s cubic-bezier(.2,.7,.3,1) both;
 }
@@ -59,7 +58,6 @@
 .hero-left h3{ animation-delay:.20s; }
 .hero-text{ animation-delay:.28s; }
 .hero-buttons{ animation-delay:.36s; }
-.hero-right{ animation-delay:.22s; }
 .hero-margin{ animation-delay:.46s; }
 
 @keyframes rise{
@@ -67,15 +65,18 @@
   to{ opacity:1; transform:none; }
 }
 
-/* the registration ticks snap in after the frame has arrived */
-.hero-photo-frame::before,
-.hero-photo-frame::after{
-  animation:tick .4s ease-out .8s both;
+/* the photo is part of the ground, so it arrives as a slow fade, not a slide */
+.hero-photo img{
+  animation:photo-in 1.2s ease-out .15s both;
 }
 
-@keyframes tick{
-  from{ opacity:0; transform:scale(.6); }
-  to{ opacity:1; transform:none; }
+.hero-photo-badge{
+  animation:rise .6s cubic-bezier(.2,.7,.3,1) .9s both;
+}
+
+@keyframes photo-in{
+  from{ opacity:0; }
+  to{ opacity:1; }
 }
 
 /* ---------------- scroll reveal ---------------- */

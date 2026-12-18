@@ -6,7 +6,7 @@ function Typing() {
 
   useEffect(() => {
     const typed = new Typed(el.current!, {
-      strings: ["Software Developer", "Flutter Developer", "React Developer", "Computer Engineer"],
+      strings: ["Software developer", "Flutter developer", "React developer", "Computer engineer"],
       typeSpeed: 70,
       backSpeed: 45,
       loop: true,

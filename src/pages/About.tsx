@@ -15,8 +15,8 @@ function About() {
         </div>
 
         <div className="about-content">
-          <h1>About Me</h1>
-          <h3>{portfolioData.title} & Software Developer</h3>
+          <h1>About me</h1>
+          <h3>{portfolioData.title} and software developer</h3>
 
           <p>{portfolioData.aboutPreview}</p>
 
@@ -38,7 +38,7 @@ function About() {
 
             <div>
               <strong>Focus:</strong>
-              <span> Web, Mobile, and Software Systems</span>
+              <span> Web, mobile, and software systems</span>
             </div>
 
             <div>
@@ -66,17 +66,17 @@ function About() {
       <section className="stats">
         <div className="stat-card">
           <p className="stat-figure">10+</p>
-          <p>Projects Completed</p>
+          <p>Projects completed</p>
         </div>
 
         <div className="stat-card">
-          <p className="stat-figure">8+</p>
-          <p>Technologies Used</p>
+          <p className="stat-figure">15+</p>
+          <p>Technologies used</p>
         </div>
 
         <div className="stat-card">
-          <p className="stat-figure">2+</p>
-          <p>Years Learning</p>
+          <p className="stat-figure">4+</p>
+          <p>Years learning</p>
         </div>
 
         <div className="stat-card">
@@ -86,17 +86,17 @@ function About() {
       </section>
 
       <section className="page">
-        <h2>Career Goals</h2>
+        <h2>Career goals</h2>
         <p className="section-text">
           I aim to grow into a professional software engineer who builds polished
           applications, contributes to meaningful projects, and keeps learning in
           areas like full-stack development, mobile engineering, and product design.
         </p>
 
-        <h2>Career Experience</h2>
+        <h2>Career experience</h2>
         <div className="services-grid">
           <div className="service-card">
-            <h3>Frontend Development</h3>
+            <h3>Front-end development</h3>
             <p>
               Built responsive interfaces and interactive web experiences using
               React, TypeScript, and modern design systems.
@@ -104,7 +104,7 @@ function About() {
           </div>
 
           <div className="service-card">
-            <h3>Mobile App Development</h3>
+            <h3>Mobile app development</h3>
             <p>
               Developed cross-platform mobile solutions with Flutter, focusing on
               usability, performance, and attractive user flows.
@@ -112,7 +112,7 @@ function About() {
           </div>
 
           <div className="service-card">
-            <h3>Software Projects</h3>
+            <h3>Software projects</h3>
             <p>
               Worked on practical projects involving databases, UI, app structure,
               and problem-solving from concept to implementation.

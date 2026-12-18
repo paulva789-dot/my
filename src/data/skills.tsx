@@ -57,7 +57,7 @@ export const skillSections = {
       icon: SiNextdotjs,
     },
     {
-      name: "Node.js & Express",
+      name: "Node.js and Express",
       description: "Layered REST APIs, JWT auth, Zod validation",
       icon: SiExpress,
     },
@@ -105,9 +105,9 @@ export const skillSections = {
   proficiency: [
     { name: "React", level: 90 },
     { name: "TypeScript", level: 88 },
-    { name: "HTML5 & CSS3", level: 92 },
+    { name: "HTML5 and CSS3", level: 92 },
     { name: "Next.js", level: 82 },
-    { name: "Node.js & Express", level: 78 },
+    { name: "Node.js and Express", level: 78 },
     { name: "PostgreSQL", level: 75 },
     { name: "Flutter", level: 70 },
     { name: "Python", level: 70 },
@@ -122,7 +122,7 @@ export const skillSections = {
       description: "Reproducible environments and container deployment.",
     },
     {
-      name: "Testing & CI",
+      name: "Testing and CI",
       description: "Automated tests and checks on every pull request.",
     },
     {

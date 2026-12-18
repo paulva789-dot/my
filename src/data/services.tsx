@@ -6,23 +6,23 @@ export type ServiceItem = {
 
 const services: ServiceItem[] = [
   {
-    title: "Web Development",
+    title: "Web development",
     description: "Modern responsive websites using React and TypeScript.",
     icon: "fas fa-code",
   },
   {
-    title: "Mobile Apps",
+    title: "Mobile apps",
     description: "Cross-platform mobile applications using Flutter.",
     icon: "fas fa-mobile-alt",
   },
   {
-    title: "UI/UX Design",
+    title: "UI/UX design",
     description: "Clean and modern interface designs.",
     icon: "fas fa-paint-brush",
   },
   {
-    title: "Backend Development",
-    description: "Java, Spring Boot, Firebase and REST APIs.",
+    title: "Back-end development",
+    description: "REST APIs with Node.js and Express, backed by PostgreSQL, Prisma or Supabase.",
     icon: "fas fa-database",
   },
 ];

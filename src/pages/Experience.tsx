@@ -10,7 +10,7 @@ function Experience() {
       <Navbar />
 
       <section className="page">
-        <h1>Experience & Education</h1>
+        <h1>Experience and education</h1>
 
         <p className="section-text">
           My academic journey and software development experience.

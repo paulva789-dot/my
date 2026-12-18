@@ -10,7 +10,7 @@ function Skills() {
       <Navbar />
 
       <section className="page">
-        <h1>Technical Skills</h1>
+        <h1>Technical skills</h1>
         <p className="section-text">
           I work across modern front-end, mobile, and software development tools
           to build practical digital products with strong performance and clean
@@ -18,7 +18,7 @@ function Skills() {
         </p>
 
         <section className="skills-page">
-          <h2>Languages &amp; Frameworks</h2>
+          <h2>Languages and frameworks</h2>
           <div className="skills-grid">
             {skillSections.programming.map((skill, index) => (
               <SkillCard
@@ -32,7 +32,7 @@ function Skills() {
         </section>
 
         <section className="tools">
-          <h2>Development Tools</h2>
+          <h2>Development tools</h2>
           <div className="skills-grid">
             {skillSections.tools.map((skill, index) => (
               <SkillCard
@@ -45,7 +45,7 @@ function Skills() {
         </section>
 
         <section className="progress-section">
-          <h2>Skill Proficiency</h2>
+          <h2>Skill proficiency</h2>
           <div className="skills-grid">
             {skillSections.proficiency.map((skill, index) => (
               <SkillCard
@@ -58,7 +58,7 @@ function Skills() {
         </section>
 
         <section className="learning">
-          <h2>Currently Learning</h2>
+          <h2>Currently learning</h2>
           <div className="skills-grid">
             {skillSections.learning.map((skill, index) => (
               <SkillCard

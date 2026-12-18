@@ -3,12 +3,6 @@ export type PortfolioSkill = {
   icon: string;
 };
 
-export type PortfolioProject = {
-  title: string;
-  description: string;
-  link: string;
-};
-
 export type PortfolioExperienceItem = {
   year: string;
   title: string;
@@ -44,24 +38,6 @@ export const skills: PortfolioSkill[] = [
   { name: "React", icon: "fab fa-react" },
   { name: "Python", icon: "fab fa-python" },
   { name: "Flutter", icon: "fas fa-mobile-alt" },
-];
-
-export const projects: PortfolioProject[] = [
-  {
-    title: "Mobile Banking App",
-    description: "Flutter + Firebase Banking Application",
-    link: "#",
-  },
-  {
-    title: "Hospital Management",
-    description: "PHP + MySQL",
-    link: "#",
-  },
-  {
-    title: "Portfolio Website",
-    description: "HTML CSS JavaScript",
-    link: "#",
-  },
 ];
 
 export const experiences: PortfolioExperienceItem[] = [
@@ -114,12 +90,12 @@ export const socialLinks: PortfolioSocialLink[] = [
 
 export const portfolioData = {
   name: "Paul Sale Eloundou",
-  title: "Computer Engineer",
+  title: "Computer engineer",
   email: "pauleloundou@icloud.com",
   cvPath: "/Paul_Eloundou_CV.pdf",
   profileImage: "profile.jpg",
   tagline:
-    "Passionate about building beautiful websites, responsive applications, Flutter mobile apps, backend systems and modern UI/UX experiences.",
+    "Passionate about building beautiful websites, responsive applications, Flutter mobile apps, backend systems, and modern UI/UX experiences.",
   aboutPreview:
     "I am a Computer Engineering student passionate about solving problems using technology. I enjoy designing responsive websites, developing Flutter applications, working with databases, and building complete software systems.",
 };

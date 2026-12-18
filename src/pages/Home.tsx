@@ -83,7 +83,7 @@ function Home() {
         </div>
 
         <div className="home-experience-list">
-          {experience.slice(0, 3).map((item) => (
+          {experience.map((item) => (
             <div className="home-card" key={item.title}>
               <h3>{item.title}</h3>
               <p className="home-meta">{item.subtitle}</p>

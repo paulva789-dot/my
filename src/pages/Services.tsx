@@ -18,7 +18,7 @@ function Services() {
       <Navbar />
 
       <section className="page">
-        <h1>My Services</h1>
+        <h1>My services</h1>
         <p className="section-text">
           I help clients turn ideas into polished digital products through
           thoughtful web development, mobile apps, UI/UX design, and modern
@@ -28,7 +28,7 @@ function Services() {
         <div className="services-grid">
           <div className="service-card">
             <FaCode />
-            <h3>Web Development</h3>
+            <h3>Web development</h3>
             <p>
               I build responsive, modern websites with clean structure, strong
               user experience, and scalable front-end architecture.
@@ -37,7 +37,7 @@ function Services() {
 
           <div className="service-card">
             <FaMobileAlt />
-            <h3>Mobile Development</h3>
+            <h3>Mobile development</h3>
             <p>
               I develop Flutter-based mobile applications focused on usability,
               performance, and smooth interaction across devices.
@@ -46,7 +46,7 @@ function Services() {
 
           <div className="service-card">
             <FaPaintBrush />
-            <h3>UI / UX Design</h3>
+            <h3>UI/UX design</h3>
             <p>
               I create elegant interfaces with intuitive layouts, strong visual
               hierarchy, and a user-centered experience.
@@ -55,7 +55,7 @@ function Services() {
 
           <div className="service-card">
             <FaLaptopCode />
-            <h3>Software Engineering</h3>
+            <h3>Software engineering</h3>
             <p>
               I support software projects from planning to implementation with
               organized logic, maintainable code, and practical problem-solving.
@@ -64,11 +64,11 @@ function Services() {
         </div>
 
         <section>
-          <h2>Why Work With Me?</h2>
+          <h2>Why work with me?</h2>
           <div className="services-grid">
             <div className="service-card">
               <FaBolt />
-              <h3>Fast Learner</h3>
+              <h3>Fast learner</h3>
               <p>I quickly adapt to new tools, frameworks, and challenges.</p>
             </div>
 
@@ -80,7 +80,7 @@ function Services() {
 
             <div className="service-card">
               <FaUsers />
-              <h3>Team Player</h3>
+              <h3>Team player</h3>
               <p>I collaborate well, communicate clearly, and support shared goals.</p>
             </div>
 

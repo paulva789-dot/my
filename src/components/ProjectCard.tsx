@@ -44,7 +44,7 @@ function ProjectCard({
 
           <a href={demo} target="_blank" rel="noreferrer">
 
-            Live Demo
+            Live demo
 
           </a>
 

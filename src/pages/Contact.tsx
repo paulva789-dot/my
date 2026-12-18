@@ -39,7 +39,7 @@ function Contact() {
     setStatus("sending");
 
     try {
-      await sendEmail(e.currentTarget);
+      await sendEmail(formData);
       setStatus("success");
       setFormData({ name: "", email: "", subject: "", message: "" });
     } catch (error) {
@@ -78,7 +78,7 @@ function Contact() {
             </a>
             <a
               className="btn-secondary"
-              href="mailto:pauleloundou@icloud.com?subject=Hello&body=Hello,%20How%20can%20we%20be%20of%20Service%20to%20you.%20Thanks%20For%20Getting%20in%20Contact"
+              href="mailto:pauleloundou@icloud.com?subject=Hello&body=Hi%20Paul%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20talk."
             >
               Quick hello
             </a>
@@ -92,10 +92,10 @@ function Contact() {
           <h3>What I can help with</h3>
           <ul>
             <li>Modern portfolio and product websites</li>
-            <li>Frontend UI development and interaction design</li>
+            <li>Front-end UI development and interaction design</li>
             <li>Creative landing pages and digital experiences</li>
           </ul>
-          <p className="hero-note">Usually replies within 24 hours.</p>
+          <p className="hero-note">I usually reply within 24 hours.</p>
         </div>
       </section>
 
@@ -176,7 +176,7 @@ function Contact() {
               <input
                 type="text"
                 name="name"
-                placeholder="Full Name"
+                placeholder="Full name"
                 value={formData.name}
                 onChange={handleChange}
                 required
@@ -186,7 +186,7 @@ function Contact() {
               <input
                 type="email"
                 name="email"
-                placeholder="Email Address"
+                placeholder="Email address"
                 value={formData.email}
                 onChange={handleChange}
                 required
@@ -206,7 +206,7 @@ function Contact() {
               <textarea
                 name="message"
                 rows={8}
-                placeholder="Write your message..."
+                placeholder="Write your message…"
                 value={formData.message}
                 onChange={handleChange}
                 required
@@ -218,12 +218,12 @@ function Contact() {
               disabled={status === "sending"}
             >
               <FaPaperPlane />
-              {status === "sending" ? "Sending..." : "Send Message"}
+              {status === "sending" ? "Sending…" : "Send message"}
             </button>
 
             {status === "success" && (
               <p className="form-status form-status-success" role="status">
-                Message sent — thanks for reaching out, I'll reply within 24 hours.
+                Message sent — thanks for reaching out, I’ll reply within 24 hours.
               </p>
             )}
             {status === "error" && (
@@ -238,7 +238,7 @@ function Contact() {
       </section>
 
       <section className="availability">
-        <h2>Available For</h2>
+        <h2>Available for</h2>
         <div className="achievement-grid">
           <div className="achievement-card">
             <FaBriefcase />
@@ -250,11 +250,11 @@ function Contact() {
           </div>
           <div className="achievement-card">
             <FaUsers />
-            <h3>Team Projects</h3>
+            <h3>Team projects</h3>
           </div>
           <div className="achievement-card">
             <FaGlobe />
-            <h3>Remote Work</h3>
+            <h3>Remote work</h3>
           </div>
         </div>
       </section>
