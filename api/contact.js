@@ -10,7 +10,7 @@
  *   CONTACT_FROM     optional — verified sender, e.g. "Portfolio <hi@yourdomain>"
  */
 
-const TO = process.env.CONTACT_TO || "pauleloundou@icloud.com";
+const TO = process.env.CONTACT_TO || "pauloeloundou@icloud.com";
 const FROM = process.env.CONTACT_FROM || "Portfolio <onboarding@resend.dev>";
 
 const LIMITS = { name: 100, email: 200, subject: 150, message: 5000 };

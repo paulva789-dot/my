@@ -120,7 +120,7 @@ function Home() {
             <Link to="/contact" className="btn-primary">
               Go to contact page
             </Link>
-            <a href="mailto:pauleloundou@icloud.com" className="btn-secondary">
+            <a href="mailto:pauloeloundou@icloud.com" className="btn-secondary">
               Email me
             </a>
           </div>

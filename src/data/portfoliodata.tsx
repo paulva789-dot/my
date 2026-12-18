@@ -91,7 +91,7 @@ export const socialLinks: PortfolioSocialLink[] = [
 export const portfolioData = {
   name: "Paul Sale Eloundou",
   title: "Computer engineer",
-  email: "pauleloundou@icloud.com",
+  email: "pauloeloundou@icloud.com",
   cvPath: "/Paul_Eloundou_CV.pdf",
   profileImage: "profile.jpg",
   tagline:

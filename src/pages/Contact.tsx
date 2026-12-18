@@ -73,12 +73,12 @@ function Contact() {
             thoughtful experience with a strong visual direction.
           </p>
           <div className="contact-hero-actions">
-            <a className="btn-primary" href="mailto:pauleloundou@icloud.com">
+            <a className="btn-primary" href="mailto:pauloeloundou@icloud.com">
               Say hello
             </a>
             <a
               className="btn-secondary"
-              href="mailto:pauleloundou@icloud.com?subject=Hello&body=Hi%20Paul%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20talk."
+              href="mailto:pauloeloundou@icloud.com?subject=Hello&body=Hi%20Paul%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20talk."
             >
               Quick hello
             </a>
@@ -113,7 +113,7 @@ function Contact() {
             <FaEnvelope />
             <div>
               <h3>Email</h3>
-              <p>pauleloundou@icloud.com</p>
+              <p>pauloeloundou@icloud.com</p>
             </div>
           </div>
 
@@ -159,7 +159,7 @@ function Contact() {
             <a href="https://www.tiktok.com/@big.paulo19" target="_blank" rel="noreferrer" aria-label="TikTok">
               <FaTiktok />
             </a>
-            <a href="mailto:pauleloundou@icloud.com" aria-label="Email">
+            <a href="mailto:pauloeloundou@icloud.com" aria-label="Email">
               <FaEnvelope />
             </a>
           </div>
@@ -230,7 +230,7 @@ function Contact() {
               <p className="form-status form-status-error" role="alert">
                 Something went wrong sending your message. Please try again or
                 email me directly at{" "}
-                <a href="mailto:pauleloundou@icloud.com">pauleloundou@icloud.com</a>.
+                <a href="mailto:pauloeloundou@icloud.com">pauloeloundou@icloud.com</a>.
               </p>
             )}
           </form>
