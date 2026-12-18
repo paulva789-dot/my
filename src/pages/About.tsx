@@ -75,7 +75,7 @@ function About() {
         </div>
 
         <div className="stat-card">
-          <p className="stat-figure">4+</p>
+          <p className="stat-figure">2+</p>
           <p>Years learning</p>
         </div>
 

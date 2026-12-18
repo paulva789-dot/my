@@ -35,18 +35,18 @@ const experience: ExperienceItem[] = [
       "Internship in web development, UI/UX design and software development.",
   },
   {
+    year: "2024 – Present",
+    title: "BTech in Computer Engineering",
+    subtitle: "University of Buea · College of Technology",
+    description:
+      "Software engineering, networking, databases and system development — normalisation and transactions, requirements and UML, HTTP, CORS and caching.",
+  },
+  {
     year: "2023",
     title: "CSSH website",
     subtitle: "Front-end developer",
     description:
       "Designed and developed a modern responsive website using HTML, CSS and JavaScript.",
-  },
-  {
-    year: "2022 – Present",
-    title: "Bachelor of Computer Engineering",
-    subtitle: "University of Buea · College of Technology",
-    description:
-      "Software engineering, networking, databases and system development — normalisation and transactions, requirements and UML, HTTP, CORS and caching.",
   },
 ];
 
