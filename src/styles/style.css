@@ -4,7 +4,7 @@ FIELD SURVEY — style.css
 A survey sheet of the terrain this developer works in.
 Ground: generated topographic contours (public/images/terrain.svg)
 Type:   one family, Archivo variable — hierarchy by WIDTH, not weight
-Colour: violet (terrain) · lavender (secondary) · amber (survey marker)
+Colour: cyanotype blue (terrain) · sky (secondary) · amber (survey marker)
 Rules:  weights 400/500/600 only · no blur · no glow · no pills on
         static metadata · squared geometry · hairline matrices
 ==========================================*/
@@ -24,31 +24,31 @@ html{
 :root,
 body.dark{
   /* 60 — canvas */
-  --bg:#0b0a17;
+  --bg:#070d1a;
   /* 30 — structure */
-  --surface:#14122b;
-  --surface-2:#1b1838;
-  --surface-3:#0f0d20;
+  --surface:#101a2f;
+  --surface-2:#16233c;
+  --surface-3:#0b1324;
 
-  --border:rgba(201,168,255,0.15);
-  --border-strong:rgba(201,168,255,0.30);
+  --border:rgba(127,191,255,0.15);
+  --border-strong:rgba(127,191,255,0.32);
 
-  --ink:#f5f2ff;
-  --ink-soft:#c9c2e6;
-  --ink-faint:#a49dc2;
+  --ink:#f1f5ff;
+  --ink-soft:#c3d0e8;
+  --ink-faint:#9babc8;
 
   /* 10 — accents */
-  --accent:#a468f7;
-  --accent-press:#8b4ae0;
-  --accent-wash:rgba(164,104,247,0.14);
-  --accent-2:#c9a8ff;
+  --accent:#62a4ff;
+  --accent-press:#478aee;
+  --accent-wash:rgba(98,164,255,0.14);
+  --accent-2:#9dd9ff;
 
   --amber:#f2b544;          /* amber as text/line */
   --amber-fill:#f2b544;     /* amber as a fill */
   --amber-on:#1d1300;       /* ink on amber fill */
   --amber-wash:rgba(242,181,68,0.13);
 
-  --on-accent:#120a2b;
+  --on-accent:#05142b;
 
   --success:#5bbd99;
   --success-wash:rgba(91,189,153,0.12);
@@ -56,41 +56,43 @@ body.dark{
   --error-wash:rgba(234,106,88,0.12);
 
   --terrain-opacity:0.30;
-  --plate:#1b1838;
+  --terrain-line:#478aee;
+  --plate:#16233c;
 }
 
 body.light{
-  --bg:#f6f5fb;
+  --bg:#f4f7fc;
   --surface:#ffffff;
-  --surface-2:#f0edf9;
-  --surface-3:#eae5f6;
+  --surface-2:#e8eff9;
+  --surface-3:#dfe8f6;
 
-  --border:rgba(40,28,78,0.14);
-  --border-strong:rgba(40,28,78,0.30);
+  --border:rgba(0,42,126,0.14);
+  --border-strong:rgba(0,42,126,0.30);
 
-  --ink:#141129;
-  --ink-soft:#453f5e;
-  --ink-faint:#5a5478;
+  --ink:#0b1327;
+  --ink-soft:#36435e;
+  --ink-faint:#4b5976;
 
-  --accent:#5b2fd4;
-  --accent-press:#4721ad;
-  --accent-wash:rgba(91,47,212,0.09);
-  --accent-2:#6c3ce9;
+  --accent:#00419c;
+  --accent-press:#002a7e;
+  --accent-wash:rgba(0,65,156,0.09);
+  --accent-2:#1159b9;
 
-  --amber:#8a4f00;
+  --amber:#6d3a00;
   --amber-fill:#f2b544;
   --amber-on:#1d1300;
   --amber-wash:rgba(242,181,68,0.22);
 
   --on-accent:#ffffff;
 
-  --success:#2d8560;
-  --success-wash:rgba(45,133,96,0.1);
+  --success:#1f6e4d;
+  --success-wash:rgba(31,110,77,0.1);
   --error:#b93d29;
   --error-wash:rgba(185,61,41,0.1);
 
   --terrain-opacity:0.46;
-  --plate:#efecf8;
+  --terrain-line:#2d71d4;
+  --plate:#e8eff9;
 }
 
 :root{

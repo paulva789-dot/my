@@ -18,7 +18,7 @@ function Skills() {
         </p>
 
         <section className="skills-page">
-          <h2>Programming Languages</h2>
+          <h2>Languages &amp; Frameworks</h2>
           <div className="skills-grid">
             {skillSections.programming.map((skill, index) => (
               <SkillCard

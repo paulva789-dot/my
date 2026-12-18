@@ -13,9 +13,19 @@ import {
   FaFire,
   FaDatabase,
   FaFigma,
-  FaServer,
   FaLinux,
 } from "react-icons/fa";
+import {
+  SiTypescript,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiVercel,
+  SiSupabase,
+  SiPostgresql,
+  SiVite,
+  SiPrisma,
+  SiExpress,
+} from "react-icons/si";
 
 export type SkillItem = {
   name: string;
@@ -27,80 +37,97 @@ export type SkillItem = {
 export const skillSections = {
   programming: [
     {
-      name: "HTML5",
-      description: "Semantic HTML, Accessibility, SEO",
-      icon: FaHtml5,
-    },
-    {
-      name: "CSS3",
-      description: "Flexbox, Grid, Animations, Responsive Design",
-      icon: FaCss3Alt,
+      name: "TypeScript",
+      description: "Typed APIs, shared types across client and server",
+      icon: SiTypescript,
     },
     {
       name: "JavaScript",
-      description: "DOM, ES6+, APIs, Async Programming",
+      description: "ES6+, async, the DOM and browser APIs",
       icon: FaJs,
     },
     {
       name: "React",
-      description: "Components, Hooks, State Management",
+      description: "Components, hooks, state and data fetching",
       icon: FaReact,
     },
     {
+      name: "Next.js",
+      description: "App Router, server rendering, API routes",
+      icon: SiNextdotjs,
+    },
+    {
+      name: "Node.js & Express",
+      description: "Layered REST APIs, JWT auth, Zod validation",
+      icon: SiExpress,
+    },
+    {
+      name: "HTML5",
+      description: "Semantic structure, accessibility, SEO",
+      icon: FaHtml5,
+    },
+    {
+      name: "CSS3",
+      description: "Flexbox, Grid, custom properties, theming",
+      icon: FaCss3Alt,
+    },
+    {
       name: "Flutter",
-      description: "Cross-platform Mobile Development",
+      description: "Cross-platform mobile development",
       icon: FaMobileAlt,
     },
     {
       name: "Python",
-      description: "Automation, Data Structures, OOP",
+      description: "Automation, data structures, OOP",
       icon: FaPython,
     },
     {
       name: "Java",
-      description: "Object-Oriented Programming",
+      description: "Object-oriented programming",
       icon: FaJava,
-    },
-    {
-      name: "C#",
-      description: "Desktop Applications and .NET Basics",
-      icon: FaCode,
     },
   ] as SkillItem[],
   tools: [
     { name: "Git", icon: FaGitAlt },
     { name: "GitHub", icon: FaGithub },
+    { name: "Vite", icon: SiVite },
+    { name: "Tailwind CSS", icon: SiTailwindcss },
+    { name: "PostgreSQL", icon: SiPostgresql },
+    { name: "Prisma", icon: SiPrisma },
+    { name: "Supabase", icon: SiSupabase },
     { name: "Firebase", icon: FaFire },
     { name: "MySQL", icon: FaDatabase },
-    { name: "VS Code", icon: FaCode },
+    { name: "Vercel", icon: SiVercel },
     { name: "Figma", icon: FaFigma },
-    { name: "XAMPP", icon: FaServer },
+    { name: "VS Code", icon: FaCode },
     { name: "Linux", icon: FaLinux },
   ] as SkillItem[],
   proficiency: [
-    { name: "HTML5", level: 95 },
-    { name: "CSS3", level: 90 },
-    { name: "JavaScript", level: 85 },
-    { name: "Flutter", level: 80 },
-    { name: "Python", level: 75 },
-    { name: "Java", level: 70 },
+    { name: "React", level: 90 },
+    { name: "TypeScript", level: 88 },
+    { name: "HTML5 & CSS3", level: 92 },
+    { name: "Next.js", level: 82 },
+    { name: "Node.js & Express", level: 78 },
+    { name: "PostgreSQL", level: 75 },
+    { name: "Flutter", level: 70 },
+    { name: "Python", level: 70 },
   ] as SkillItem[],
   learning: [
     {
       name: "React Native",
-      description: "Building mobile applications with JavaScript.",
+      description: "Taking the React model to native mobile.",
     },
     {
-      name: "Next.js",
-      description: "Modern React Framework for production websites.",
+      name: "Docker",
+      description: "Reproducible environments and container deployment.",
+    },
+    {
+      name: "Testing & CI",
+      description: "Automated tests and checks on every pull request.",
     },
     {
       name: "Artificial Intelligence",
-      description: "Exploring machine learning and intelligent systems.",
-    },
-    {
-      name: "Cloud Computing",
-      description: "Firebase, deployment and cloud services.",
+      description: "Machine learning and intelligent systems.",
     },
   ] as SkillItem[],
 };

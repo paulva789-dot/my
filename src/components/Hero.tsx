@@ -1,4 +1,4 @@
-import profile from "../assets/profile-tiktok.jpg";
+import profile from "../assets/profile.jpg";
 import Typing from "./Typing";
 import Terrain from "./Terrain";
 import { portfolioData } from "../data/portfoliodata";

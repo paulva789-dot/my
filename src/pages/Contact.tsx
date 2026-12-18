@@ -129,7 +129,7 @@ function Contact() {
             <FaGithub />
             <div>
               <h3>GitHub</h3>
-              <p>github.com/PaulEloundou</p>
+              <p>github.com/paulva789-dot</p>
             </div>
           </div>
 
@@ -150,7 +150,7 @@ function Contact() {
           </div>
 
           <div className="social-links">
-            <a href="https://github.com/PaulEloundou" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <a href="https://github.com/paulva789-dot" target="_blank" rel="noreferrer" aria-label="GitHub">
               <FaGithub />
             </a>
             <a href="https://www.instagram.com/mfeguesale" target="_blank" rel="noreferrer" aria-label="Instagram">

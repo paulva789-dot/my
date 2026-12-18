@@ -23,6 +23,12 @@
   height:100%;
 }
 
+/* The SVG file carries a hardcoded stroke attribute. A CSS rule beats a
+   presentation attribute, so the contours follow the theme, not the file. */
+.terrain path{
+  stroke:var(--terrain-line);
+}
+
 /* every contour carries pathLength="1", so one dash value draws them all evenly */
 .terrain .contour{
   stroke-dasharray:1;
