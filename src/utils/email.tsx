@@ -1,19 +1,36 @@
-import emailjs from "@emailjs/browser";
+/**
+ * Contact-form delivery.
+ *
+ * The browser only ever talks to our own /api/contact function. The Resend
+ * API key lives in a server environment variable, so it is never shipped in
+ * the bundle — anything imported here would be public.
+ */
 
-const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID as string | undefined;
-const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID as string | undefined;
-const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY as string | undefined;
+export interface ContactMessage {
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+}
 
-export const isEmailConfigured = Boolean(SERVICE_ID && TEMPLATE_ID && PUBLIC_KEY);
+export async function sendEmail(data: ContactMessage): Promise<void> {
+  let response: Response;
 
-export const sendEmail = (form: HTMLFormElement) => {
-  if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
-    return Promise.reject(
-      new Error(
-        "EmailJS is not configured. Set VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID and VITE_EMAILJS_PUBLIC_KEY."
-      )
-    );
+  try {
+    response = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+  } catch {
+    throw new Error("Could not reach the server. Check your connection and try again.");
   }
 
-  return emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form, PUBLIC_KEY);
-};
+  if (!response.ok) {
+    const reason = await response
+      .json()
+      .then((body: { error?: string }) => body.error)
+      .catch(() => undefined);
+    throw new Error(reason || "The message could not be sent. Please try again.");
+  }
+}
