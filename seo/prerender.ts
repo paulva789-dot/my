@@ -17,7 +17,7 @@ import type { Post, PostBlock } from "../src/data/posts.ts";
 
 /** Change this one value (or set SITE_URL) when the site moves to its own domain. */
 export const SITE_URL = (
-  process.env.SITE_URL ?? "https://portfolio-paul-eloundou.vercel.app"
+  process.env.SITE_URL ?? "https://www.pauleloundou.com"
 ).replace(/\/$/, "");
 
 const SITE_NAME = "Paul Sale Eloundou";

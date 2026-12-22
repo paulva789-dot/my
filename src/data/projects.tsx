@@ -78,7 +78,7 @@ const projects = [
     image: "/images/portfolio.jpg",
     technologies: ["React", "TypeScript", "Vite", "CSS"],
     github: "https://github.com/paulva789-dot/my",
-    demo: "https://portfolio-paul-eloundou.vercel.app",
+    demo: "https://www.pauleloundou.com",
   },
 ];
 
