@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -11,6 +12,16 @@ type Props = {
 
 function NotFound({ subject = "page" }: Props) {
   useDocumentTitle("Not found");
+
+  // Unknown URLs still return 200 (the app shell), so tell search engines
+  // not to index this page instead of letting it count as a soft 404.
+  useEffect(() => {
+    const meta = document.createElement("meta");
+    meta.name = "robots";
+    meta.content = "noindex";
+    document.head.appendChild(meta);
+    return () => meta.remove();
+  }, []);
 
   const title = `${subject.charAt(0).toUpperCase()}${subject.slice(1)} not found`;
 
