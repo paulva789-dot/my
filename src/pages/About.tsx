@@ -3,8 +3,11 @@ import Footer from "../components/Footer";
 import PageTransition from "../components/PageTransition";
 import profile from "../assets/profile.jpg";
 import { portfolioData } from "../data/portfoliodata";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function About() {
+  useDocumentTitle("About");
+
   return (
     <PageTransition>
       <Navbar />

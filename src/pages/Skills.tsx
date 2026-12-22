@@ -3,8 +3,11 @@ import Footer from "../components/Footer";
 import PageTransition from "../components/PageTransition";
 import SkillCard from "../components/SkillCard";
 import { skillSections } from "../data/skills";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function Skills() {
+  useDocumentTitle("Skills");
+
   return (
     <PageTransition>
       <Navbar />

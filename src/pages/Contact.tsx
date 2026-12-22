@@ -15,6 +15,7 @@ import {
   FaUsers,
   FaGlobe,
 } from "react-icons/fa";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 interface ContactFormData {
   name: string;
@@ -26,6 +27,7 @@ interface ContactFormData {
 type SubmitStatus = "idle" | "sending" | "success" | "error";
 
 function Contact() {
+  useDocumentTitle("Contact");
   const [formData, setFormData] = useState<ContactFormData>({
     name: "",
     email: "",

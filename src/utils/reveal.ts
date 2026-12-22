@@ -16,6 +16,7 @@ const TARGETS = [
   ".skills-grid",
   ".services-grid",
   ".projects-grid",
+  ".blog-grid",
   ".achievement-grid",
   ".timeline-card",
   ".stat-card",

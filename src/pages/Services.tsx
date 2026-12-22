@@ -11,8 +11,11 @@ import {
   FaPaintBrush,
   FaLaptopCode,
 } from "react-icons/fa";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function Services() {
+  useDocumentTitle("Services");
+
   return (
     <PageTransition>
       <Navbar />

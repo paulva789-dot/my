@@ -8,8 +8,13 @@ import projects from "../data/projects";
 import services from "../data/services";
 import experience from "../data/experience";
 import { skillSections } from "../data/skills";
+import posts from "../data/posts";
+import PostCard from "../components/PostCard";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function Home() {
+  useDocumentTitle();
+
   const featuredSkills = [
     ...skillSections.programming.slice(0, 4),
     ...skillSections.tools.slice(0, 4),
@@ -90,6 +95,25 @@ function Home() {
               <p>{item.description}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section id="blog" className="home-section">
+        <div className="home-section-heading">
+          <h2>Latest writing</h2>
+          <p>Notes on back ends, interfaces and what I learn along the way.</p>
+        </div>
+
+        <div className="blog-grid">
+          {posts.slice(0, 3).map((post) => (
+            <PostCard key={post.slug} post={post} />
+          ))}
+        </div>
+
+        <div className="home-actions">
+          <Link to="/blog" className="btn-secondary">
+            All posts
+          </Link>
         </div>
       </section>
 

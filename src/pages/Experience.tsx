@@ -3,8 +3,11 @@ import Footer from "../components/Footer";
 import PageTransition from "../components/PageTransition";
 import TimelineItem from "../components/TimelineItem";
 import experience from "../data/experience";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function Experience() {
+  useDocumentTitle("Experience");
+
   return (
     <PageTransition>
       <Navbar />

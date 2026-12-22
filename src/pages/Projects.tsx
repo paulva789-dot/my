@@ -3,8 +3,11 @@ import Footer from "../components/Footer";
 import PageTransition from "../components/PageTransition";
 import ProjectCard from "../components/ProjectCard";
 import projects from "../data/projects";
+import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 function Projects() {
+  useDocumentTitle("Projects");
+
   return (
     <PageTransition>
       <Navbar />

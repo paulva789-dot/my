@@ -9,6 +9,7 @@ const navigationLinks = [
   { to: "/skills", label: "Skills" },
   { to: "/projects", label: "Projects" },
   { to: "/experience", label: "Experience" },
+  { to: "/blog", label: "Blog" },
   { to: "/services", label: "Services" },
   { to: "/contact", label: "Contact" },
 ];

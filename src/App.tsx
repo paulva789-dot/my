@@ -12,6 +12,9 @@ import Projects from './pages/Projects';
 import Experience from './pages/Experience';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
+import NotFound from './pages/NotFound';
 
 /** Re-arms the scroll reveal whenever a new page's markup lands. */
 const Reveal: React.FC = () => {
@@ -48,7 +51,10 @@ const App: React.FC = () => {
         <Route path="/projects" element={<Projects />} />
         <Route path="/experience" element={<Experience />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <ScrollControls />
     </Router>
